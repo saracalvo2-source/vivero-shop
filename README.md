@@ -8,10 +8,8 @@ Permite explorar un catálogo de plantas, agregar productos y realizar pedidos.
 ## 👥 Integrantes y Roles
 
 | Nombre | Rol | Tecnología |
-|--------|-----|-----------|
-| Sara Calvo Duque | Frontend Developer | React + Vite |
 | Manuela Cruz Marín | Backend Developer | Node.js + Express |
-| Joan Sebastian Loaiza Díaz | Database Administrator | MySQL + AWS Aurora RDS |
+
 
 ---
 
@@ -110,4 +108,4 @@ vivero-shop/
 
 ---
 
-Universidad Tecnológica de Pereira · TS5C4 Programación Web G401 · 2026
+Universidad Tecnológica de Pereira · Base de datos· 2026
