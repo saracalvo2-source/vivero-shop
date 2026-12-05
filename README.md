@@ -1,6 +1,6 @@
 # 🌿 Varium - Vivero Shop
 
-Aplicación web de tienda de plantas desarrollada como proyecto final de Programación Web.
+Aplicación web de tienda de plantas desarrollada como proyecto final de Base de datos.
 Permite explorar un catálogo de plantas, agregar productos y realizar pedidos.
 
 ---
